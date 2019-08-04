@@ -2,7 +2,7 @@
 ZotCurve is a resource I created to allow students to see the grade distributions of classes from previous years at UCI
 
 ## How do I use ZotCurve
-1. Travel to zotcurve.github.io
+1. Travel to [zotcurve.github.io](zotcurve.github.io)
 2. Enter at least one of the bold search parameters
 3. Click on the desired class
 4. Done!
