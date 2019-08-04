@@ -1,0 +1,26 @@
+## What is ZotCurve?
+ZotCurve is a resource I created to allow students to see the grade distributions of classes from previous years at UCI
+
+## How do I use ZotCurve
+1. Travel to zotcurve.github.io
+2. Enter at least one of the bold search parameters
+3. Click on the desired class
+4. Done!
+
+## Does ZotCurve have bugs?
+Almost certainly, the web app is only in its alpha stage at the moment and to be quite honest, I didn't really test the application that rigorously. Please report any bugs [here](https://github.com/ZotCurve/ZotCurve.github.io/issues).
+
+## Can I contribute?
+Yes! All the source code is hosted right here on github and I welcome all students to help contribute to make the website a better resource for all members of our community. The most pressing issues at the moment is a need for improved CSS because right now the site looks straight out of 2007.
+
+## I think you should add this feature
+If you have a suggestion for features you can suggest them [here](https://github.com/ZotCurve/ZotCurve.github.io/issues).
+
+## How did you acquire this information?
+I made a [California Public Records Act](https://en.wikipedia.org/wiki/California_Public_Records_Act) request to [UCI's Public Records Office](www.pro.uci.edu).
+
+## How often will you be updating your records?
+I'm unsure if I will add classes immediately after the end of the quarter of if I will be adding classes annually.
+
+## Is ZotCurve affiliated with UCI?
+No.
