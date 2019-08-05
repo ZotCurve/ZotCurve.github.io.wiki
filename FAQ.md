@@ -17,7 +17,7 @@ Yes! All the source code is hosted right [here on GitHub](https://github.com/Zot
 If you have a suggestion for features you can suggest them [here](https://github.com/ZotCurve/ZotCurve.github.io/issues).
 
 ## What is the span of your database?
-The database consists of classes from Fall of 2010 to the Spring of 2019, however, Summer terms are only available from starting from 2014.
+The database consists of classes from Fall of 2010 to the Spring of 2019, however, Summer terms are only available starting from 2014.
 
 ## I can't find a class
 If you can't find a specific class after searching for it by its Course Code, because UCI has omitted it from its records. If you can find it by Course Code but not other search terms please report it as a bug [here](https://github.com/ZotCurve/ZotCurve.github.io/issues).
