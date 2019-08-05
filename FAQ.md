@@ -8,7 +8,7 @@ ZotCurve is a resource I created to allow students to see the grade distribution
 4. Done!
 
 ## Does ZotCurve have bugs?
-Almost certainly, the web app is only in its alpha stage at the moment and to be quite honest, I didn't really test the application that rigorously. Please report any bugs [here](https://github.com/ZotCurve/ZotCurve.github.io/issues).
+Almost certainly, the web app is only in its beta stage at the moment and to be quite honest, I didn't really test the application that rigorously. Please report any bugs [here](https://github.com/ZotCurve/ZotCurve.github.io/issues).
 
 ## Can I contribute?
 Yes! All the source code is hosted right [here on GitHub](https://github.com/ZotCurve/ZotCurve.github.io) and I welcome all students to help contribute to make the website a better resource for all members of our community. The most pressing issues at the moment is a need for improved CSS because right now the site looks straight out of 2007.
