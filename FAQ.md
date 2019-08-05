@@ -23,7 +23,7 @@ The database consists of classes from Fall of 2010 to the Spring of 2019, howeve
 If you can't find a specific class after searching for it by its Course Code, it's because UCI has omitted it from its records. If you can find it by Course Code but not other search terms please report it as a bug [here](https://github.com/ZotCurve/ZotCurve.github.io/issues).
 
 ## How did you acquire this information?
-I made a [California Public Records Act](https://en.wikipedia.org/wiki/California_Public_Records_Act) request to [UCI's Public Records Office](https://www.pro.uci.edu).
+I made a [California Public Records Act](https://en.wikipedia.org/wiki/California_Public_Records_Act) request to [UCI's Public Records Office](http://www.pro.uci.edu).
 
 ## How often will you be updating your records?
 I'm unsure if I will add classes immediately after the end of the quarter of if I will be adding classes annually.
