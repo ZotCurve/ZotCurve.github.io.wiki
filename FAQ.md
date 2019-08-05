@@ -20,7 +20,7 @@ If you have a suggestion for features you can suggest them [here](https://github
 The database consists of classes from Fall of 2010 to the Spring of 2019, however, Summer terms are only available starting from 2014.
 
 ## I can't find a class
-If you can't find a specific class after searching for it by its Course Code, because UCI has omitted it from its records. If you can find it by Course Code but not other search terms please report it as a bug [here](https://github.com/ZotCurve/ZotCurve.github.io/issues).
+If you can't find a specific class after searching for it by its Course Code, it's because UCI has omitted it from its records. If you can find it by Course Code but not other search terms please report it as a bug [here](https://github.com/ZotCurve/ZotCurve.github.io/issues).
 
 ## How did you acquire this information?
 I made a [California Public Records Act](https://en.wikipedia.org/wiki/California_Public_Records_Act) request to [UCI's Public Records Office](www.pro.uci.edu).
