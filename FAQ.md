@@ -1,5 +1,5 @@
 ## What is ZotCurve?
-ZotCurve is a resource I created to allow students to see the grade distributions of classes from previous years at UCI
+ZotCurve is a resource I created to allow students to see the grade distributions of classes from previous years at UCI.
 
 ## How do I use ZotCurve
 1. Travel to [zotcurve.github.io](zotcurve.github.io)
@@ -11,10 +11,13 @@ ZotCurve is a resource I created to allow students to see the grade distribution
 Almost certainly, the web app is only in its alpha stage at the moment and to be quite honest, I didn't really test the application that rigorously. Please report any bugs [here](https://github.com/ZotCurve/ZotCurve.github.io/issues).
 
 ## Can I contribute?
-Yes! All the source code is hosted right here on github and I welcome all students to help contribute to make the website a better resource for all members of our community. The most pressing issues at the moment is a need for improved CSS because right now the site looks straight out of 2007.
+Yes! All the source code is hosted right [here on GitHub](https://github.com/ZotCurve/ZotCurve.github.io) and I welcome all students to help contribute to make the website a better resource for all members of our community. The most pressing issues at the moment is a need for improved CSS because right now the site looks straight out of 2007.
 
 ## I think you should add this feature
 If you have a suggestion for features you can suggest them [here](https://github.com/ZotCurve/ZotCurve.github.io/issues).
+
+## What is the span of your database?
+The database consists of classes from Fall of 2010 to the Spring of 2019, however, Summer terms are only available from starting from 2014.
 
 ## How did you acquire this information?
 I made a [California Public Records Act](https://en.wikipedia.org/wiki/California_Public_Records_Act) request to [UCI's Public Records Office](www.pro.uci.edu).
@@ -24,3 +27,6 @@ I'm unsure if I will add classes immediately after the end of the quarter of if 
 
 ## Is ZotCurve affiliated with UCI?
 No.
+
+## You didn't answer my question!
+Still have questions? Ask them [here](https://github.com/ZotCurve/ZotCurve.github.io/issues).
